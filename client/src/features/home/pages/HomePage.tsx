@@ -21,7 +21,7 @@ export default function HomePage() {
         eyebrow={greeting()}
         eyebrowLang="it"
         title="What do you want to practise?"
-        description="Your progress through Nuovo Espresso 1, from the tests you've taken on this device."
+        description="Your progress through Nuovo Espresso 1 and 2, from the tests you've taken on this device."
         hideDescriptionOnMobile
       />
 

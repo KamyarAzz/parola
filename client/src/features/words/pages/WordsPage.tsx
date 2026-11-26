@@ -2,7 +2,7 @@ import {useSearchParams} from "react-router";
 import PageHeader from "../../../components/PageHeader";
 import SearchInput from "../../../components/search/SearchInput";
 import MixBanner from "../../../components/study/MixBanner";
-import {lessonRange} from "../../../data/lessons";
+import {courseName, lessonRange} from "../../../data/lessons";
 import {withParam} from "../../../lib/urlParams";
 import {allWordsGroup} from "../../../lib/words";
 import type {WordGrouping} from "../../../types";
@@ -21,7 +21,7 @@ export default function WordsPage() {
   return (
     <div className="flex flex-col gap-6 md:gap-8">
       <PageHeader
-        eyebrow="Nuovo Espresso 1"
+        eyebrow={courseName}
         title="Practise words"
         description={`Vocabulary from lessons ${lessonRange}. Pick a lesson or a topic, look over the words, then test yourself.`}
         hideDescriptionOnMobile

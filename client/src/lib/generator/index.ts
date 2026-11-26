@@ -8,6 +8,7 @@ import type {
 import {expandAnswers} from "../sentencePatterns";
 import {sentenceQuestion} from "../sentenceQuestion";
 import {QUESTIONS_PER_TEST, lessonSets, shuffle} from "../studySets";
+import {lessons11to13} from "./templates/lessons11to13";
 import {lessons1to2} from "./templates/lessons1to2";
 import {lessons3to4} from "./templates/lessons3to4";
 import {lessons5to6} from "./templates/lessons5to6";
@@ -20,6 +21,7 @@ export const sentenceTemplates = [
   ...lessons5to6,
   ...lessons7to8,
   ...lessons9to10,
+  ...lessons11to13,
 ];
 
 const byLesson: FreshSentenceGroup[] = lessonSets(

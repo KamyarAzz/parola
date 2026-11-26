@@ -3,7 +3,7 @@ import ChipToggle from "../../../components/ChipToggle";
 import PageHeader from "../../../components/PageHeader";
 import MixBanner from "../../../components/study/MixBanner";
 import StudySetGrid from "../../../components/study/StudySetGrid";
-import {lessonRange, lessons} from "../../../data/lessons";
+import {courseName, lessonRange, lessons} from "../../../data/lessons";
 import {sentenceGroupings} from "../../../data/sentences";
 import {allScenariosGroup, scenarioGroups} from "../../../lib/sentences";
 import type {Scenario, SentenceGrouping} from "../../../types";
@@ -21,7 +21,7 @@ export default function SentencesPage() {
   return (
     <div className="flex flex-col gap-6 md:gap-8">
       <PageHeader
-        eyebrow="Nuovo Espresso 1"
+        eyebrow={courseName}
         title="Build sentences"
         description={`Say real things in Italian: dialogues, short texts and drills from lessons ${lessonRange}. Type each line, or use word tiles if you're stuck.`}
         hideDescriptionOnMobile

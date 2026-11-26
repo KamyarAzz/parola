@@ -1,6 +1,7 @@
 # Parola
 
-Learn Italian with Nuovo Espresso 1 (lessons 1–10): practise the words, verbs,
+Learn Italian with Nuovo Espresso 1 (lessons 1–10) and the first lessons of
+Nuovo Espresso 2 (lessons 11–13): practise the words, verbs,
 grammar and sentences of each lesson, and see exactly what to work on next.
 
 > Status: the client is complete and works offline as an installable app.

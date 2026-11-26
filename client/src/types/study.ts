@@ -7,7 +7,7 @@ export interface Lesson {
   summary: string;
 }
 
-/** Anything that belongs to a Nuovo Espresso 1 lesson */
+/** Anything that belongs to a lesson (Nuovo Espresso 1 or 2) */
 export interface LessonItem {
   lesson: number;
 }

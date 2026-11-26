@@ -67,3 +67,25 @@ export function withPreposition(
 export function prepThe(prep: Preposition, noun: Noun, plural = false) {
   return withPreposition(prep, nounWord(noun, plural), noun.g, plural);
 }
+
+const quelloForms: Record<Article, string> = {
+  il: "quel",
+  lo: "quello",
+  "l'": "quell'",
+  la: "quella",
+  i: "quei",
+  gli: "quegli",
+  le: "quelle",
+};
+
+/** "questo cappotto", "queste scarpe". */
+export function questo(noun: Noun, plural = false) {
+  const ending = noun.g === "f" ? (plural ? "e" : "a") : plural ? "i" : "o";
+  return `quest${ending} ${nounWord(noun, plural)}`;
+}
+
+/** "quel cappotto", "quegli stivali", "quell'impermeabile": like the article. */
+export function quello(noun: Noun, plural = false) {
+  const word = nounWord(noun, plural);
+  return join(quelloForms[articleFor(word, noun.g, plural)], word);
+}

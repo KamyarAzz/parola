@@ -1,7 +1,7 @@
 # Parola client
 
 The Parola web app: words, verbs, grammar and sentence practice for Nuovo
-Espresso 1, a practice home and results. Built with React 19, Vite, TypeScript,
+Espresso 1 and 2, a practice home and results. Built with React 19, Vite, TypeScript,
 Tailwind CSS v4, React Router and Zustand; installable as a PWA.
 
 Design: [Parola canvas](https://claude.ai/artifact/6X519kZCHzDS4whNGfQHw9)

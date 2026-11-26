@@ -1,4 +1,4 @@
-import {lessonRange} from "../../../data/lessons";
+import {courseName, lessonRange} from "../../../data/lessons";
 import {useSearchParams} from "react-router";
 import ChipToggle from "../../../components/ChipToggle";
 import PageHeader from "../../../components/PageHeader";
@@ -19,7 +19,7 @@ export default function VerbsPage() {
   return (
     <div className="flex flex-col gap-6 md:gap-8">
       <PageHeader
-        eyebrow="Nuovo Espresso 1"
+        eyebrow={courseName}
         title="Practise verbs"
         description={`Verbs from lessons ${lessonRange} in the present tense, io to loro. Look over the forms, then test yourself.`}
         hideDescriptionOnMobile

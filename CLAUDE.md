@@ -1,6 +1,6 @@
 # Parola
 
-A web app for learning Italian with Nuovo Espresso 1: practise words, verbs,
+A web app for learning Italian with Nuovo Espresso 1 and 2: practise words, verbs,
 grammar and sentences lesson by lesson, then see progress and what to work on
 next.
 
@@ -118,7 +118,8 @@ the client. Don't skip them with `--no-verify`.
     (e.g. `usePracticeSession`), so pages stay small
   - Create a folder only when it has a file in it.
 - `components/` – shared UI
-- `data/` – course content (Nuovo Espresso 1, lessons 1–10) and static config.
+- `data/` – course content (Nuovo Espresso 1, lessons 1–10, then Nuovo
+  Espresso 2 from lesson 11) and static config.
   No sample or made-up progress data: progress comes from saved tests.
 - `stores/` – Zustand stores
 - `lib/` – helper functions

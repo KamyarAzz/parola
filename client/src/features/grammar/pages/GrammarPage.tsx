@@ -2,7 +2,7 @@ import {useSearchParams} from "react-router";
 import PageHeader from "../../../components/PageHeader";
 import SearchInput from "../../../components/search/SearchInput";
 import MixBanner from "../../../components/study/MixBanner";
-import {lessonRange} from "../../../data/lessons";
+import {courseName, lessonRange} from "../../../data/lessons";
 import {allGrammarGroup} from "../../../lib/grammar";
 import {withParam} from "../../../lib/urlParams";
 import type {GrammarGrouping} from "../../../types";
@@ -21,7 +21,7 @@ export default function GrammarPage() {
   return (
     <div className="flex flex-col gap-6 md:gap-8">
       <PageHeader
-        eyebrow="Nuovo Espresso 1"
+        eyebrow={courseName}
         title="Practise grammar"
         description={`The grammar from lessons ${lessonRange} in short summaries. Read the rule, then test yourself.`}
         hideDescriptionOnMobile

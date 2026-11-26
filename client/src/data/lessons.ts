@@ -1,6 +1,7 @@
 import type {Lesson} from "../types";
 
-// Nuovo Espresso 1, the lessons studied so far.
+// Nuovo Espresso 1 (lessons 1–10), then Nuovo Espresso 2 from lesson 11:
+// book 2's lesson 1 is lesson 11 here.
 export const lessons: Lesson[] = [
   {
     number: 1,
@@ -52,7 +53,28 @@ export const lessons: Lesson[] = [
     title: "La famiglia",
     summary: "Family members, what's whose, what you did last weekend",
   },
+  {
+    number: 11,
+    title: "In giro per negozi",
+    summary:
+      "Espresso 2, lesson 1: clothes and colours, sizes, giving advice, comparing",
+  },
+  {
+    number: 12,
+    title: "Quando ero piccola…",
+    summary:
+      "Espresso 2, lesson 2: childhood memories, animals, what you used to do",
+  },
+  {
+    number: 13,
+    title: "Un tipo interessante",
+    summary:
+      "Espresso 2, lesson 3: looks and personality, polite requests and advice",
+  },
 ];
 
-/** "1–10": the lessons the app covers, for labels. */
+/** "1–13": the lessons the app covers, for labels. */
 export const lessonRange = `${lessons[0].number}–${lessons[lessons.length - 1].number}`;
+
+/** The books the lessons come from, for page labels. */
+export const courseName = "Nuovo Espresso 1–2";

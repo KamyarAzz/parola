@@ -3,15 +3,17 @@ import type {
   ScenarioFormatInfo,
   SentenceGrouping,
 } from "../../types";
+import {scenariosLessons11to13} from "./lessons11to13";
 import {scenariosLessons1to4} from "./lessons1to4";
 import {scenariosLessons5to8} from "./lessons5to8";
 import {scenariosLessons9to10} from "./lessons9to10";
 
-// Sentence practice for Nuovo Espresso 1, lessons 1–10.
+// Sentence practice for Nuovo Espresso 1 and 2, lessons 1–13.
 export const scenarios = [
   ...scenariosLessons1to4,
   ...scenariosLessons5to8,
   ...scenariosLessons9to10,
+  ...scenariosLessons11to13,
 ];
 
 export const scenarioFormats: ScenarioFormatInfo[] = [

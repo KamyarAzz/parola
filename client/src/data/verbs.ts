@@ -46,7 +46,7 @@ export const verbGroupings: GroupingOption<VerbGrouping>[] = [
   {value: "type", label: "By type"},
 ];
 
-// Verbs from Nuovo Espresso 1, lessons 1–10. Regular and reflexive verbs are
+// Verbs from Nuovo Espresso 1 and 2, lessons 1–13. Regular and reflexive verbs are
 // conjugated in lib/verbs.ts; irregular ones list their present tense forms.
 export const verbs: Verb[] = [
   // Lezione 1
@@ -240,4 +240,73 @@ export const verbs: Verb[] = [
   {it: "vivere", en: "to live", lesson: 10, type: "ere"},
   {it: "telefonare", en: "to phone", lesson: 10, type: "are"},
   {it: "regalare", en: "to give (as a present)", lesson: 10, type: "are"},
+
+  // Lezione 11
+  {
+    it: "piacere",
+    en: "to please, to be liked",
+    lesson: 11,
+    type: "irregular",
+    forms: ["piaccio", "piaci", "piace", "piacciamo", "piacete", "piacciono"],
+  },
+  {it: "provare", en: "to try (on)", lesson: 11, type: "are"},
+  {it: "portare", en: "to wear / to bring", lesson: 11, type: "are"},
+  {it: "indossare", en: "to wear", lesson: 11, type: "are"},
+  {it: "cambiare", en: "to change / to exchange", lesson: 11, type: "are"},
+  {it: "costare", en: "to cost", lesson: 11, type: "are"},
+  {it: "consigliare", en: "to advise", lesson: 11, type: "are"},
+  {it: "sembrare", en: "to seem", lesson: 11, type: "are"},
+  {it: "aprire", en: "to open", lesson: 11, type: "ire"},
+  {it: "chiudere", en: "to close", lesson: 11, type: "ere"},
+
+  // Lezione 12
+  {it: "ricordarsi", en: "to remember", lesson: 12, type: "reflexive"},
+  {it: "raccontare", en: "to tell (a story)", lesson: 12, type: "are"},
+  {it: "passare", en: "to spend (time) / to pass", lesson: 12, type: "are"},
+  {it: "crescere", en: "to grow up", lesson: 12, type: "ere"},
+  {it: "nuotare", en: "to swim", lesson: 12, type: "are"},
+  {it: "disegnare", en: "to draw", lesson: 12, type: "are"},
+  {it: "pensare", en: "to think", lesson: 12, type: "are"},
+  {
+    it: "dire",
+    en: "to say / to tell",
+    lesson: 12,
+    type: "irregular",
+    forms: ["dico", "dici", "dice", "diciamo", "dite", "dicono"],
+  },
+
+  // Lezione 13
+  {
+    it: "farcela",
+    en: "to manage (it)",
+    lesson: 13,
+    type: "irregular",
+    forms: [
+      "ce la faccio",
+      "ce la fai",
+      "ce la fa",
+      "ce la facciamo",
+      "ce la fate",
+      "ce la fanno",
+    ],
+  },
+  {
+    it: "andarsene",
+    en: "to leave, to go away",
+    lesson: 13,
+    type: "irregular",
+    forms: [
+      "me ne vado",
+      "te ne vai",
+      "se ne va",
+      "ce ne andiamo",
+      "ve ne andate",
+      "se ne vanno",
+    ],
+  },
+  {it: "cominciare", en: "to begin", lesson: 13, type: "are"},
+  {it: "assomigliare", en: "to look like", lesson: 13, type: "are"},
+  {it: "descrivere", en: "to describe", lesson: 13, type: "ere"},
+  {it: "innamorarsi", en: "to fall in love", lesson: 13, type: "reflexive"},
+  {it: "arrabbiarsi", en: "to get angry", lesson: 13, type: "reflexive"},
 ];

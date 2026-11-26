@@ -13,7 +13,10 @@ export type WordTopicId =
   | "holidays"
   | "shopping"
   | "routine"
-  | "family";
+  | "family"
+  | "clothes"
+  | "childhood"
+  | "character";
 
 export interface Word extends LessonItem {
   it: string;
